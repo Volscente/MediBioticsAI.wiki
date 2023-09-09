@@ -10,5 +10,5 @@ Understand each RNA molecule's structure.
 * Computational power
 * Hard splitting in training and test data
 
-# Resources
+# Resources
 * [Stanford DAS Lab](https://daslab.stanford.edu/)
