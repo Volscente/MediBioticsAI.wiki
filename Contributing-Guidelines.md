@@ -1,25 +1,25 @@
-This page illustrates how to contribute to the Vendor Growth Data Science Utils repository.
+This page illustrates how to contribute to the MediBioticsAI repository.
 
 Please follow the steps listed below.
 
 # 1. Create Issue & Branch
 * From the GitHub repository page, go to the `Projects` tab
-* Select the GitHub Project `Vendor Growth Data Science Utils Project` (or go directly to [Vendor Growth Data Science Utils Project](https://github.com/orgs/deliveryhero/projects/103))
+* Select the GitHub Project `MediBioticsAI Project` (or go directly to [MediBioticsAI Project](https://github.com/users/Volscente/projects/5/views/1))
 * Under the `In Progress` column, select `Add Item`
-* Give the issue a proper name following the convention `<Jira Ticket> <Name>` (e.g., VPADSS-168 Implement New Feature)
+* Give the issue a proper name following the convention `<Feature Name>` (e.g., Develop Linear Regression Model)
 * Click on the new created issue
-* Click on `Convert to an issue` and select the `vg-ds-utils` GitHub repository
+* Click on `Convert to an issue` and select the `MediBioticsAI` GitHub repository
 * Fill the following fields:
   * Description
     * Feature Description (As a ..., I want do ..., In order to ...)
     * Changelog (list of changes)
   * Assignees
   * Labels
-  * Milestones (Choose the topic more related to your feature. If not present, contact the repository admin to create a new milestone. Otherwise select `General Utils`)
+  * Milestones (Choose the topic more related to your feature. If not present, contact the repository admin to create a new milestone.)
   * Priority
   * Size
 * Click on `Open in a new tab`
-* Select `Create a new branch` with the following convention `<Jira Ticket>_name-of-the-branch` (e.g., VPADSS-168_implement-new-feature) and ensure to use the `dev` branch as the source
+* Select `Create a new branch` with the following convention `<name-of-the-feature>` (e.g., develop-linear-regression-model) and ensure to use the `dev` branch as the source
 * Change the status of the Issue to _In Progress_ (If not already done)
 
 # 2. Implement Feature
@@ -81,11 +81,11 @@ def test_general_utils_dummy_function(input_status: str,
 * Click `New Pull Request`
 * Ensure to select the `base` branch as `dev` and the `compare` branch as the your feature branch (**NOTE:** No PR from a feature branch to the `main` branch is allowed and it would be automatically rejected)
 * Click on `Create Pull Request`
-* Ensure to fill the name of the PR with the name of the Issue WITHOUT the Jira Toclet (e.g., Implement New Feature)
+* Ensure to fill the name of the PR with the name of the Issue (e.g., Develop Linear Regression Model)
 * Ensure to fill the comment below as in the example below:
 ```md
 # Description
-The PR resolves https://github.com/deliveryhero/vg-ds-utils/issues/1 issue, which is related to implement contributing guidelines for this repository.
+The PR resolves [#Link to the Issue] issue, which is related to implement contributing guidelines for this repository.
 
 # Changelog
 - Poetry init
