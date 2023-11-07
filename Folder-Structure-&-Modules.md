@@ -5,6 +5,10 @@
 ## Justfile
 It includes several project-specific commands.
 
+## .github
+### workflows
+* `pull_request_workflow.yml` - Workflow triggered on PRs that runs PyLint and PyTest
+
 # src
 ## logging_module
 ### logging_module
