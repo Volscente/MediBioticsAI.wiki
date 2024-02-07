@@ -98,7 +98,7 @@ The PR resolves [#Link to the Issue] issue, which is related to implement contri
 - Test Workflow for PR
 ```
 * Fill the following fields:
-  * Reviewerds
+  * Reviewers
   * Assignees (at least yourself)
   * Labels
   * Projects
