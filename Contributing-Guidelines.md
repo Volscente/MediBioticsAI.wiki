@@ -46,7 +46,7 @@ def test_general_utils(name: str) -> str:
         message: String sentence to display
     """
 ``` 
-* Include all the necessary **PyTest tests** under the appropriate file in `src.test.<file_name>.py`. If the appropriate `<file_name>.py` does not exist, create a new one following the convention `test_<module_name>.py`. If in doubt, consult the repository admin. Implement the tests as in the following sample code:
+* Include all the necessary **PyTest tests** under the appropriate file in `test.<file_name>.py`. If the appropriate `<file_name>.py` does not exist, create a new one following the convention `test_<module_name>.py`. If in doubt, consult the repository admin. Implement the tests as in the following sample code:
 ```python
 @pytest.mark.parametrize('input_status, expected_output', [
     ('OK', 'Generaul utils dummy function  execution result: OK'),
